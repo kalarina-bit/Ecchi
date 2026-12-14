@@ -52,4 +52,4 @@ Interface icons — [Remix Icon](https://remixicon.com) (Apache-2.0).
 [GPL-3.0-only](LICENSE)
 
 
-## More me at https://nocturna.skysparkle.cc/g/echii
+## More me at https://nocturna.skysparkle.cc/g/ecchi
