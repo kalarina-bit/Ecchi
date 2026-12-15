@@ -16,6 +16,10 @@
 </p>
 
 <p align="center">
+  <a href="https://nocturna.skysparkle.cc/g/ecchi"><img src="assets/badges/get-it-on-nocturna.svg" height="56" alt="Get it on Nocturna"></a>
+</p>
+
+<p align="center">
   <img src="assets/screenshots/1-browse.jpg" width="160" alt="Home screen">
   <img src="assets/screenshots/2-details.jpg" width="160" alt="Title page">
   <img src="assets/screenshots/3-player.jpg" width="160" alt="Player">
@@ -50,6 +54,3 @@ Interface icons — [Remix Icon](https://remixicon.com) (Apache-2.0).
 ## License
 
 [GPL-3.0-only](LICENSE)
-
-
-## More me at https://nocturna.skysparkle.cc/g/ecchi
