@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nocturna.skysparkle.cc/g/ecchi"><img src="assets/badges/get-it-on-nocturna.svg" height="56" alt="Get it on Nocturna"></a>
+  <a href="https://nocturna.skysparkle.cc/g/ecchi"><img src="assets/badge_nocturna.png" height="52" alt="Get it on Nocturna"></a>
 </p>
 
 <p align="center">
